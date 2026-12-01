@@ -8,13 +8,13 @@
   "v2_spec_sha256": "1ed15c4c00d49512ceacfeb6b00ca5d4dba2ba665f3ace9e1bc4ad3b6a1e2162"
  },
  "v2_today": {
-  "value": 10.4,
+  "value": 23.9,
   "zone": "cool",
   "families": {
    "price_structure": 17.1,
-   "onchain_valuation": null,
-   "network_usage": null,
-   "attention": 14.1,
+   "onchain_valuation": 13.2,
+   "network_usage": 74.2,
+   "attention": 15.1,
    "timing": 0.0
   },
   "date": "2026-11-30"
