@@ -35,7 +35,7 @@
     "score_at_top": 92.9,
     "max_near_top": 92.9,
     "max_near_top_date": "2013-12-04",
-    "max_in_window": 93.3,
+    "max_in_window": 93.0,
     "max_in_window_date": "2013-04-09",
     "T70": {
      "first_cross": "2013-01-16",
@@ -59,8 +59,8 @@
     },
     "bottom": "2015-01-14",
     "bottom_price": 176,
-    "score_at_bottom": 20.5,
-    "min_near_bottom": 20.4,
+    "score_at_bottom": 20.3,
+    "min_near_bottom": 20.3,
     "min_near_bottom_date": "2015-05-01"
    },
    "fitted": {
@@ -69,7 +69,7 @@
     "score_at_top": 92.9,
     "max_near_top": 92.9,
     "max_near_top_date": "2013-12-04",
-    "max_in_window": 93.3,
+    "max_in_window": 93.0,
     "max_in_window_date": "2013-04-09",
     "T70": {
      "first_cross": "2013-01-16",
@@ -93,8 +93,8 @@
     },
     "bottom": "2015-01-14",
     "bottom_price": 176,
-    "score_at_bottom": 20.5,
-    "min_near_bottom": 20.4,
+    "score_at_bottom": 20.3,
+    "min_near_bottom": 20.3,
     "min_near_bottom_date": "2015-05-01"
    },
    "rules": null
@@ -119,12 +119,12 @@
      "activity"
     ],
     "fitted_weights": {
-     "mayer": 0.21066578002211162,
-     "trend_mult": 0.19938262060761971,
-     "mvrv_z": 0.1818633161317204,
-     "pi_ratio": 0.10615179183864404,
-     "trends": 0.08944865895436753,
-     "activity": 0.2124878324455366
+     "mayer": 0.2102718258246025,
+     "trend_mult": 0.1990097664103671,
+     "mvrv_z": 0.18152322379799873,
+     "pi_ratio": 0.10595328335775285,
+     "trends": 0.09115142967875778,
+     "activity": 0.21209047093052097
     },
     "score_hot": {
      "equal": 92.0,
@@ -181,10 +181,10 @@
    "fitted": {
     "top": "2017-12-16",
     "top_price": 19641,
-    "score_at_top": 91.3,
-    "max_near_top": 91.3,
+    "score_at_top": 91.4,
+    "max_near_top": 91.4,
     "max_near_top_date": "2017-12-16",
-    "max_in_window": 91.3,
+    "max_in_window": 91.4,
     "max_in_window_date": "2017-12-16",
     "T70": {
      "first_cross": "2017-03-01",
@@ -192,7 +192,7 @@
      "price_pct_of_top": 6.3,
      "false_episodes": [
       "2019-06-24..2019-07-13",
-      "2020-12-02..2020-12-31"
+      "2020-12-01..2020-12-31"
      ]
     },
     "T80": {
@@ -213,8 +213,8 @@
     },
     "bottom": "2018-12-15",
     "bottom_price": 3185,
-    "score_at_bottom": 18.8,
-    "min_near_bottom": 18.8,
+    "score_at_bottom": 18.9,
+    "min_near_bottom": 18.9,
     "min_near_bottom_date": "2019-02-07"
    },
    "rules": {
@@ -262,14 +262,14 @@
      "activity"
     ],
     "fitted_weights": {
-     "cycle_day": 0.02987866993682333,
-     "mayer": 0.17405014195393925,
-     "p200w": 0.15108796918942347,
-     "trend_mult": 0.13990432844778308,
-     "mvrv_z": 0.15061298999043596,
-     "pi_ratio": 0.11454693561973217,
-     "trends": 0.0569380017639602,
-     "activity": 0.1829809630979025
+     "cycle_day": 0.029846642151561662,
+     "mayer": 0.1738635727196644,
+     "p200w": 0.15092601375288453,
+     "trend_mult": 0.13975436106977804,
+     "mvrv_z": 0.15045154369743727,
+     "pi_ratio": 0.114424149543104,
+     "trends": 0.05794889639989321,
+     "activity": 0.18278482066567694
     },
     "score_hot": {
      "equal": 88.0,
@@ -348,8 +348,8 @@
     },
     "bottom": "2022-11-09",
     "bottom_price": 15758,
-    "score_at_bottom": 12.2,
-    "min_near_bottom": 12.2,
+    "score_at_bottom": 12.3,
+    "min_near_bottom": 12.3,
     "min_near_bottom_date": "2022-11-09"
    },
    "rules": {
@@ -393,14 +393,14 @@
      "activity"
     ],
     "fitted_weights": {
-     "cycle_day": 0.19545508674983028,
-     "mayer": 0.15063574979014455,
-     "p200w": 0.13996333028588398,
-     "trend_mult": 0.13431092731479435,
-     "mvrv_z": 0.13498593241549114,
-     "pi_ratio": 0.07521708676335914,
-     "trends": 0.04753598922344659,
-     "activity": 0.12189589745704987
+     "cycle_day": 0.195308100841979,
+     "mayer": 0.15052246886813866,
+     "p200w": 0.13985807522442686,
+     "trend_mult": 0.13420992296686976,
+     "mvrv_z": 0.1348844204510129,
+     "pi_ratio": 0.07516052209693021,
+     "trends": 0.04825226010514973,
+     "activity": 0.12180422944549281
     },
     "score_hot": {
      "equal": 68.0,
