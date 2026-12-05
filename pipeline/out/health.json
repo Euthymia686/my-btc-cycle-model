@@ -8,12 +8,12 @@
   "v2_spec_sha256": "1ed15c4c00d49512ceacfeb6b00ca5d4dba2ba665f3ace9e1bc4ad3b6a1e2162"
  },
  "v2_today": {
-  "value": 11.5,
+  "value": 23.6,
   "zone": "cool",
   "families": {
    "price_structure": 10.7,
-   "onchain_valuation": null,
-   "network_usage": null,
+   "onchain_valuation": 3.5,
+   "network_usage": 80.1,
    "attention": 23.9,
    "timing": 0.0
   },
