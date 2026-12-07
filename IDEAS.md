@@ -23,3 +23,8 @@ Next review: 2027-10-25.
   estimator that uses every cycle; (3) report the spread between the two single-cycle shapes ($379K vs $631K middles at the
   2029 top) as the band's real uncertainty. Caveat: with four cycles, any new estimator can be tuned to fit by chance, so it
   must be pre-registered and graded live, and the 2026-10-25 band stays graded as frozen.
+- 2026-12-07: Break test (b), fake random-walk data, on copies of the frozen band (details in `BREAKLOG.md`). Proposals for the yearly review, nothing applied:
+  (1) disclose that the band's top-size hit rate on three held-out tops (1 of 3) matches what random-walk data gives (27% to 32%), so size skill is unproven;
+  timing is the stronger result (2 of 3 within 30 days, against 6% to 19% on fake data); (2) a future band version needs a fallback when a past
+  cycle peak is below the trend line, since rho cannot be computed then (14% to 43% of fake series); (3) keep grading timing and height separately.
+  Caveat: three cycles only; the 2026-10-25 band stays graded as frozen.
