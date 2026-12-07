@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-05",
+ "asof": "2026-12-06",
  "status": {
   "top": {
    "final": false,
@@ -13,8 +13,8 @@
   "floor_breaks": [
    {
     "start": "2026-11-15",
-    "end": "2026-11-29",
-    "weeks": 3
+    "end": "2026-12-06",
+    "weeks": 4
    }
   ],
   "K1_close_above_band_high": null
@@ -44,7 +44,7 @@
     "date": "2030-06-04",
     "source": "band at its post-peak low date"
    },
-   "path_mae": 0.14505748587605288
+   "path_mae": 0.17333379747156238
   },
   "C1": {
    "label": "Competitor 1: ensemble-corrected band (frozen snapshot)",
@@ -70,7 +70,7 @@
     "date": "2030-06-04",
     "source": "equal-weight ensemble"
    },
-   "path_mae": 0.14505748587605288
+   "path_mae": 0.17333379747156238
   },
   "C2": {
    "label": "Competitor 2: S1 size law (frozen snapshot value)",
@@ -110,11 +110,11 @@
   "low": null,
   "path": {
    "mae": {
-    "band": 0.14505748587605288,
-    "C1": 0.14505748587605288,
-    "trend": 0.27116412603487206,
-    "unscaled2": 0.06573592095595107,
-    "last_cycle": 0.04773356474853045
+    "band": 0.17333379747156238,
+    "C1": 0.17333379747156238,
+    "trend": 0.2996169809413118,
+    "unscaled2": 0.09417921530369962,
+    "last_cycle": 0.0676569636367715
    },
    "best": "last_cycle",
    "final": false
@@ -124,7 +124,7 @@
  "benchmarks": {
   "trend": {
    "height": {
-    "point": 290860.03026308585,
+    "point": 290860.03026308346,
     "range": [
      null,
      null
@@ -198,20 +198,20 @@
   }
  },
  "path": {
-  "weeks": 5,
+  "weeks": 6,
   "final": false,
   "formal_results_allowed": false,
   "mae": {
-   "band": 0.14505748587605288,
-   "C1": 0.14505748587605288,
-   "trend": 0.27116412603487206,
-   "unscaled2": 0.06573592095595107,
-   "last_cycle": 0.04773356474853045
+   "band": 0.17333379747156238,
+   "C1": 0.17333379747156238,
+   "trend": 0.2996169809413118,
+   "unscaled2": 0.09417921530369962,
+   "last_cycle": 0.0676569636367715
   },
   "coverage": {
-   "band": 0.2,
+   "band": 0.16666666666666666,
    "constant_width": 0.0,
-   "C1": 0.2
+   "C1": 0.16666666666666666
   },
   "H4_primary_DM_band_vs_trend": null,
   "secondary_DM_holm": {
