@@ -42,7 +42,7 @@
      "lead_days": 322,
      "price_pct_of_top": 1.3,
      "false_episodes": [
-      "2016-12-23..2016-12-28"
+      "2016-12-23..2016-12-29"
      ]
     },
     "T80": {
@@ -76,7 +76,7 @@
      "lead_days": 322,
      "price_pct_of_top": 1.3,
      "false_episodes": [
-      "2016-12-23..2016-12-28"
+      "2016-12-23..2016-12-29"
      ]
     },
     "T80": {
@@ -119,12 +119,12 @@
      "activity"
     ],
     "fitted_weights": {
-     "mayer": 0.20977409058305896,
-     "trend_mult": 0.19853868963265173,
-     "mvrv_z": 0.18109353948204943,
-     "pi_ratio": 0.10570248093627965,
-     "trends": 0.093302768598755,
-     "activity": 0.21158843076720524
+     "mayer": 0.20931293127416453,
+     "trend_mult": 0.19810222979795372,
+     "mvrv_z": 0.1806954303958383,
+     "pi_ratio": 0.10547010865941021,
+     "trends": 0.09529601699014272,
+     "activity": 0.21112328288249052
     },
     "score_hot": {
      "equal": 92.0,
@@ -174,7 +174,7 @@
     },
     "bottom": "2018-12-15",
     "bottom_price": 3185,
-    "score_at_bottom": 24.7,
+    "score_at_bottom": 24.6,
     "min_near_bottom": 23.1,
     "min_near_bottom_date": "2019-02-07"
    },
@@ -213,8 +213,8 @@
     },
     "bottom": "2018-12-15",
     "bottom_price": 3185,
-    "score_at_bottom": 19.1,
-    "min_near_bottom": 18.9,
+    "score_at_bottom": 19.2,
+    "min_near_bottom": 19.0,
     "min_near_bottom_date": "2019-02-07"
    },
    "rules": {
@@ -262,14 +262,14 @@
      "activity"
     ],
     "fitted_weights": {
-     "cycle_day": 0.02983105703194692,
-     "mayer": 0.17377278580421432,
-     "p200w": 0.1508472042182853,
-     "trend_mult": 0.1396813850739225,
-     "mvrv_z": 0.15037298191843243,
-     "pi_ratio": 0.11436440030738129,
-     "trends": 0.05844081033306704,
-     "activity": 0.1826893753127502
+     "cycle_day": 0.0298026128552604,
+     "mayer": 0.17360709191621598,
+     "p200w": 0.15070337007506812,
+     "trend_mult": 0.13954819763800275,
+     "mvrv_z": 0.1502295999503719,
+     "pi_ratio": 0.11425535284032348,
+     "trends": 0.05933859534695436,
+     "activity": 0.18251517937780293
     },
     "score_hot": {
      "equal": 88.0,
@@ -314,15 +314,15 @@
     },
     "bottom": "2022-11-09",
     "bottom_price": 15758,
-    "score_at_bottom": 15.5,
-    "min_near_bottom": 15.5,
+    "score_at_bottom": 15.6,
+    "min_near_bottom": 15.6,
     "min_near_bottom_date": "2022-11-09"
    },
    "fitted": {
     "top": "2021-11-08",
     "top_price": 67542,
-    "score_at_top": 63.8,
-    "max_near_top": 63.8,
+    "score_at_top": 63.9,
+    "max_near_top": 63.9,
     "max_near_top_date": "2021-11-08",
     "max_in_window": 82.8,
     "max_in_window_date": "2021-01-14",
@@ -348,8 +348,8 @@
     },
     "bottom": "2022-11-09",
     "bottom_price": 15758,
-    "score_at_bottom": 12.3,
-    "min_near_bottom": 12.3,
+    "score_at_bottom": 12.4,
+    "min_near_bottom": 12.4,
     "min_near_bottom_date": "2022-11-09"
    },
    "rules": {
@@ -393,14 +393,14 @@
      "activity"
     ],
     "fitted_weights": {
-     "cycle_day": 0.19538844314382608,
-     "mayer": 0.1505843880695258,
-     "p200w": 0.1399156075011066,
-     "trend_mult": 0.13426513180918298,
-     "mvrv_z": 0.13493990675585957,
-     "pi_ratio": 0.07519144026841038,
-     "trends": 0.04786074739333041,
-     "activity": 0.12185433505875808
+     "cycle_day": 0.1951575336144138,
+     "mayer": 0.15040642785024927,
+     "p200w": 0.1397502556176191,
+     "trend_mult": 0.13410645764246312,
+     "mvrv_z": 0.13478043514194737,
+     "pi_ratio": 0.0751025792292985,
+     "trends": 0.04898598296620698,
+     "activity": 0.12171032793780182
     },
     "score_hot": {
      "equal": 68.0,
@@ -421,9 +421,9 @@
     "top": "2025-10-06",
     "top_price": 124824,
     "score_at_top": 62.1,
-    "max_near_top": 68.1,
+    "max_near_top": 67.9,
     "max_near_top_date": "2025-08-13",
-    "max_in_window": 68.1,
+    "max_in_window": 67.9,
     "max_in_window_date": "2025-08-13",
     "T70": {
      "first_cross": null,
@@ -438,9 +438,7 @@
      "false_episodes": []
     },
     "T68": {
-     "first_cross": "2025-08-13",
-     "lead_days": 54,
-     "price_pct_of_top": 98.9,
+     "first_cross": null,
      "false_episodes": []
     }
    },
@@ -448,9 +446,9 @@
     "top": "2025-10-06",
     "top_price": 124824,
     "score_at_top": 63.0,
-    "max_near_top": 70.3,
+    "max_near_top": 70.2,
     "max_near_top_date": "2025-08-13",
-    "max_in_window": 70.3,
+    "max_in_window": 70.2,
     "max_in_window_date": "2025-08-13",
     "T70": {
      "first_cross": "2025-08-13",
