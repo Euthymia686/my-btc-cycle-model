@@ -42,7 +42,7 @@
      "lead_days": 322,
      "price_pct_of_top": 1.3,
      "false_episodes": [
-      "2016-12-23..2016-12-28"
+      "2016-12-23..2016-12-29"
      ]
     },
     "T80": {
@@ -76,7 +76,7 @@
      "lead_days": 322,
      "price_pct_of_top": 1.3,
      "false_episodes": [
-      "2016-12-23..2016-12-28"
+      "2016-12-23..2016-12-29"
      ]
     },
     "T80": {
@@ -119,12 +119,12 @@
      "activity"
     ],
     "fitted_weights": {
-     "mayer": 0.21117043509771552,
-     "trend_mult": 0.19986024659636017,
-     "mvrv_z": 0.18229897419418503,
-     "pi_ratio": 0.10640608107598577,
-     "trends": 0.08726741074306144,
-     "activity": 0.2129968522926919
+     "mayer": 0.21018289432151807,
+     "trend_mult": 0.1989255980364732,
+     "mvrv_z": 0.18144645111067467,
+     "pi_ratio": 0.10590847191090882,
+     "trends": 0.0915358143632863,
+     "activity": 0.21200077025713893
     },
     "score_hot": {
      "equal": 92.0,
@@ -174,17 +174,17 @@
     },
     "bottom": "2018-12-15",
     "bottom_price": 3185,
-    "score_at_bottom": 25.0,
-    "min_near_bottom": 23.3,
+    "score_at_bottom": 24.5,
+    "min_near_bottom": 23.1,
     "min_near_bottom_date": "2019-02-07"
    },
    "fitted": {
     "top": "2017-12-16",
     "top_price": 19641,
-    "score_at_top": 91.3,
-    "max_near_top": 91.3,
+    "score_at_top": 91.4,
+    "max_near_top": 91.4,
     "max_near_top_date": "2017-12-16",
-    "max_in_window": 91.3,
+    "max_in_window": 91.4,
     "max_in_window_date": "2017-12-16",
     "T70": {
      "first_cross": "2017-03-01",
@@ -214,7 +214,7 @@
     "bottom": "2018-12-15",
     "bottom_price": 3185,
     "score_at_bottom": 18.8,
-    "min_near_bottom": 18.6,
+    "min_near_bottom": 18.8,
     "min_near_bottom_date": "2019-02-07"
    },
    "rules": {
@@ -262,14 +262,14 @@
      "activity"
     ],
     "fitted_weights": {
-     "cycle_day": 0.029877796898555128,
-     "mayer": 0.17404505630471748,
-     "p200w": 0.15108355448223448,
-     "trend_mult": 0.1399002405204128,
-     "mvrv_z": 0.1506085891618774,
-     "pi_ratio": 0.11454358862140485,
-     "trends": 0.056965557515788925,
-     "activity": 0.18297561649500904
+     "cycle_day": 0.029826682596878592,
+     "mayer": 0.17374730371126237,
+     "p200w": 0.15082508393943012,
+     "trend_mult": 0.13966090215410487,
+     "mvrv_z": 0.15035093117967624,
+     "pi_ratio": 0.11434762987773353,
+     "trends": 0.058578880852451366,
+     "activity": 0.18266258568846291
     },
     "score_hot": {
      "equal": 88.0,
@@ -293,7 +293,7 @@
     "max_near_top": 65.8,
     "max_near_top_date": "2021-10-20",
     "max_in_window": 77.5,
-    "max_in_window_date": "2021-04-15",
+    "max_in_window_date": "2021-02-21",
     "T70": {
      "first_cross": "2021-01-02",
      "lead_days": 310,
@@ -314,8 +314,8 @@
     },
     "bottom": "2022-11-09",
     "bottom_price": 15758,
-    "score_at_bottom": 15.5,
-    "min_near_bottom": 15.5,
+    "score_at_bottom": 15.6,
+    "min_near_bottom": 15.6,
     "min_near_bottom_date": "2022-11-09"
    },
    "fitted": {
@@ -348,8 +348,8 @@
     },
     "bottom": "2022-11-09",
     "bottom_price": 15758,
-    "score_at_bottom": 12.2,
-    "min_near_bottom": 12.2,
+    "score_at_bottom": 12.3,
+    "min_near_bottom": 12.3,
     "min_near_bottom_date": "2022-11-09"
    },
    "rules": {
@@ -393,14 +393,14 @@
      "activity"
     ],
     "fitted_weights": {
-     "cycle_day": 0.19561887914273296,
-     "mayer": 0.15076198334244087,
-     "p200w": 0.14008062029438345,
-     "trend_mult": 0.13442348057981135,
-     "mvrv_z": 0.13509905133834033,
-     "pi_ratio": 0.0752801190785217,
-     "trends": 0.046737819362160454,
-     "activity": 0.12199804686160881
+     "cycle_day": 0.1954563380642438,
+     "mayer": 0.15063671416865237,
+     "p200w": 0.13996422633896435,
+     "trend_mult": 0.1343117871808743,
+     "mvrv_z": 0.13498679660299154,
+     "pi_ratio": 0.07521756830736179,
+     "trends": 0.0475298914954985,
+     "activity": 0.12189667784141324
     },
     "score_hot": {
      "equal": 68.0,
@@ -420,7 +420,7 @@
    "equal": {
     "top": "2025-10-06",
     "top_price": 124824,
-    "score_at_top": 62.1,
+    "score_at_top": 62.2,
     "max_near_top": 67.9,
     "max_near_top_date": "2025-08-13",
     "max_in_window": 67.9,
@@ -445,10 +445,10 @@
    "fitted": {
     "top": "2025-10-06",
     "top_price": 124824,
-    "score_at_top": 63.0,
-    "max_near_top": 70.2,
+    "score_at_top": 63.1,
+    "max_near_top": 70.3,
     "max_near_top_date": "2025-08-13",
-    "max_in_window": 70.2,
+    "max_in_window": 70.3,
     "max_in_window_date": "2025-08-13",
     "T70": {
      "first_cross": "2025-08-13",
