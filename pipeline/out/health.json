@@ -8,16 +8,16 @@
   "v2_spec_sha256": "1ed15c4c00d49512ceacfeb6b00ca5d4dba2ba665f3ace9e1bc4ad3b6a1e2162"
  },
  "v2_today": {
-  "value": 24.3,
+  "value": 24.0,
   "zone": "cool",
   "families": {
-   "price_structure": 9.8,
-   "onchain_valuation": 4.0,
-   "network_usage": 82.1,
-   "attention": 25.8,
+   "price_structure": 10.0,
+   "onchain_valuation": 5.7,
+   "network_usage": 82.6,
+   "attention": 21.6,
    "timing": 0.0
   },
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "fan_backtest": {
   "freezes": [
@@ -185,46 +185,46 @@
    },
    {
     "freeze": "2024-01-01",
-    "days": 1080,
+    "days": 1081,
     "in90": 1.0,
-    "in50": 0.75,
+    "in50": 0.749,
     "below5": 0.0,
     "above95": 0.0,
-    "fixed_corridor_in90": 0.947
+    "fixed_corridor_in90": 0.946
    },
    {
     "freeze": "2024-07-01",
-    "days": 898,
+    "days": 899,
     "in90": 0.997,
-    "in50": 0.79,
+    "in50": 0.789,
     "below5": 0.003,
     "above95": 0.0,
-    "fixed_corridor_in90": 0.942
+    "fixed_corridor_in90": 0.941
    },
    {
     "freeze": "2025-01-01",
-    "days": 714,
+    "days": 715,
     "in90": 0.999,
-    "in50": 0.947,
+    "in50": 0.945,
     "below5": 0.0,
     "above95": 0.001,
-    "fixed_corridor_in90": 0.933
+    "fixed_corridor_in90": 0.931
    },
    {
     "freeze": "2025-07-01",
-    "days": 533,
+    "days": 534,
     "in90": 0.998,
-    "in50": 0.568,
+    "in50": 0.567,
     "below5": 0.0,
     "above95": 0.002,
-    "fixed_corridor_in90": 0.897
+    "fixed_corridor_in90": 0.895
    }
   ],
   "summary": {
    "all": {
     "in90": 0.982,
     "in50": 0.703,
-    "days": 23925
+    "days": 23929
    },
    "0-1y": {
     "in90": 0.969,
@@ -233,13 +233,13 @@
    },
    "1-2y": {
     "in90": 0.976,
-    "in50": 0.674,
-    "days": 7817
+    "in50": 0.673,
+    "days": 7819
    },
    "2-3y": {
     "in90": 1.0,
     "in50": 0.802,
-    "days": 8078
+    "days": 8080
    },
    "fixed_corridor_all_in90": 0.897
   },
@@ -247,15 +247,15 @@
   "note": "Each freeze uses only data up to that date. Overlapping windows (every 6 months), so the rows are not independent; about 2.5 halving cycles of out-of-sample history in total."
  },
  "forward": {
-  "days": 52,
-  "in90": 0.4230769230769231,
-  "in50": 0.11538461538461539,
-  "below5": 0.5769230769230769,
+  "days": 53,
+  "in90": 0.41509433962264153,
+  "in50": 0.11320754716981132,
+  "below5": 0.5849056603773585,
   "above95": 0.0,
   "since": "2026-10-25",
   "last": {
-   "date": "2026-12-16",
-   "close": 43946.8720338983,
+   "date": "2026-12-17",
+   "close": 44877.3135677966,
    "in90": false,
    "in50": false,
    "position_pct": 0.0
@@ -263,39 +263,39 @@
  },
  "trend_drift": [
   {
-   "fit_date": "2026-12-16",
+   "fit_date": "2026-12-17",
    "slope_b": 5.623,
-   "trend_at_horizon": 271200.0
+   "trend_at_horizon": 271051.0
   },
   {
-   "fit_date": "2025-12-16",
+   "fit_date": "2025-12-17",
    "slope_b": 5.701,
-   "trend_at_horizon": 302342.0
+   "trend_at_horizon": 302292.0
   },
   {
-   "fit_date": "2024-12-16",
+   "fit_date": "2024-12-17",
    "slope_b": 5.699,
-   "trend_at_horizon": 301137.0
+   "trend_at_horizon": 301180.0
   },
   {
-   "fit_date": "2022-12-16",
-   "slope_b": 5.825,
-   "trend_at_horizon": 364282.0
+   "fit_date": "2022-12-17",
+   "slope_b": 5.824,
+   "trend_at_horizon": 364010.0
   },
   {
-   "fit_date": "2018-12-16",
+   "fit_date": "2018-12-17",
    "slope_b": 5.877,
-   "trend_at_horizon": 399259.0
+   "trend_at_horizon": 398877.0
   }
  ],
  "fan_today": {
-  "asof": "2026-12-16",
+  "asof": "2026-12-17",
   "at_horizon": {
-   "q5": 97058.0,
-   "q25": 179310.0,
-   "q50": 268480.0,
-   "q75": 397825.0,
-   "q95": 922111.0
+   "q5": 96604.0,
+   "q25": 178308.0,
+   "q50": 266939.0,
+   "q75": 395831.0,
+   "q95": 916907.0
   }
  }
 }
