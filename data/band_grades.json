@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-26",
+ "asof": "2026-12-27",
  "status": {
   "top": {
    "final": false,
@@ -13,8 +13,8 @@
   "floor_breaks": [
    {
     "start": "2026-11-15",
-    "end": "2026-12-20",
-    "weeks": 6
+    "end": "2026-12-27",
+    "weeks": 7
    }
   ],
   "K1_close_above_band_high": null
@@ -44,7 +44,7 @@
     "date": "2030-06-04",
     "source": "band at its post-peak low date"
    },
-   "path_mae": 0.20980539943734655
+   "path_mae": 0.2232373004353057
   },
   "C1": {
    "label": "Competitor 1: ensemble-corrected band (frozen snapshot)",
@@ -70,7 +70,7 @@
     "date": "2030-06-04",
     "source": "equal-weight ensemble"
    },
-   "path_mae": 0.20980539943734655
+   "path_mae": 0.2232373004353057
   },
   "C2": {
    "label": "Competitor 2: S1 size law (frozen snapshot value)",
@@ -110,11 +110,11 @@
   "low": null,
   "path": {
    "mae": {
-    "band": 0.20980539943734655,
-    "C1": 0.20980539943734655,
-    "trend": 0.3346427840705888,
-    "unscaled2": 0.13137636013215892,
-    "last_cycle": 0.09603535503079208
+    "band": 0.2232373004353057,
+    "C1": 0.2232373004353057,
+    "trend": 0.3445719960859946,
+    "unscaled2": 0.14595227917674553,
+    "last_cycle": 0.11126719861011757
    },
    "best": "last_cycle",
    "final": false
@@ -198,20 +198,20 @@
   }
  },
  "path": {
-  "weeks": 8,
+  "weeks": 9,
   "final": false,
   "formal_results_allowed": false,
   "mae": {
-   "band": 0.20980539943734655,
-   "C1": 0.20980539943734655,
-   "trend": 0.3346427840705888,
-   "unscaled2": 0.13137636013215892,
-   "last_cycle": 0.09603535503079208
+   "band": 0.2232373004353057,
+   "C1": 0.2232373004353057,
+   "trend": 0.3445719960859946,
+   "unscaled2": 0.14595227917674553,
+   "last_cycle": 0.11126719861011757
   },
   "coverage": {
-   "band": 0.125,
+   "band": 0.1111111111111111,
    "constant_width": 0.0,
-   "C1": 0.125
+   "C1": 0.1111111111111111
   },
   "H4_primary_DM_band_vs_trend": null,
   "secondary_DM_holm": {
